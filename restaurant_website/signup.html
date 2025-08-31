@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="stylesheet" href="css\login.css"> 
+		<script language="javascript" src="javascript\signup.js"> </script>
+		<script language="javascript" src="javascript\Password.js"> </script>
+		 
+	</head>
+	<body>
+		
+		
+		<form id="registrationForm" onsubmit="return validateForm()">
+			<table border="0" align="center" valign="center">
+				<tr>
+					<th colspan="2">
+						<h1>sign up to your account </h1>
+					</th>
+				</tr>
+				
+				
+				<tr>	
+					<td align="center" colspan="2">	
+						<input placeholder="First name" class="input" name="name" id="name" type="text"> 
+					</td>
+				</tr>
+				<tr>
+					<th colspan="2">
+						<span id="nameError" class="error"></span>
+					</th>
+				</tr>
+				
+				
+				<tr>	
+					<td align="center" colspan="2">	
+						<input placeholder="Mobile no." class="input" name="mobile" id="mobile" type="text" maxlength="10"  > 
+					</td>
+				</tr>
+				<tr>
+					<th colspan="2">
+						 <span id="mobileError" class="error"></span>
+					</th>
+				</tr>
+				
+				
+				<tr>	
+					<td align="center" colspan="2">	
+						<input placeholder="Email" class="input" name="email" id="email" type="email" > 
+					</td>
+				</tr>
+				<tr>
+					<th colspan="2">
+						 <span id="emailError" class="error"></span>
+					</th>
+				</tr>
+				
+				
+				<tr>	
+					<td align="center" colspan="2">	
+						<input placeholder="City" class="input" name="city" id="city" type="text" > 
+					</td>
+				</tr>
+				<tr>
+					<th colspan="2">
+						<span id="cityError" class="error"></span>
+					</th>
+				</tr>
+				
+				
+				<tr> 
+					<td align="center" colspan="2">
+						<input placeholder="Password" class="input" name="Password" id="password" type="password" maxlength="12"> 
+					</td>	
+				</tr>
+				<tr>
+					<th colspan="2" >
+						<span id="passwordError" class="error"></span>
+					</th>
+				</tr>
+				<tr>
+					<th colspan="2" >
+						<span id="passwordError1" class="error"></span>
+					</th>
+				</tr>
+	
+				
+				
+				
+				<tr>
+					<th align="center">
+						<a href="index.html">
+							<input type="button" value="cancle" class="button1"> 
+						</a> 
+					</th>
+					<th>
+						<a href="Password.html">
+							<input type="submit" value="sign up" class="button1" >
+						</a>		
+					</th>
+				</tr>
+				<tr> 
+					<td align="center" colspan="2">
+						Already have an account? <a href="signin.html"> sign in </a> 
+					</td>	
+				</tr>
+			</table>
+		</form>		
+	</body>
+</html>
+		
